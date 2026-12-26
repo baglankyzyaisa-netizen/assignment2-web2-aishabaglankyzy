@@ -7,7 +7,7 @@ The Products API from Assignment 1, rebuilt with Express 5 in an MVC-style struc
 - **Full name:** Aisha Baglankyzy
 - **Group:** SE-2537
 - **Last digit of student ID:** 4
-- **Variant:** 4 — Products (`/api/products`), filter field `category`
+- **Variant:** 4 Products (`/api/products`), filter field `category`
 
 ## Install and run
 
